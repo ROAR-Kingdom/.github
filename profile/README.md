@@ -12,10 +12,10 @@ We build practical AI workflows, custom web apps, and community-driven experienc
 - **ROAR of Soul** — our community branch dedicated to personal growth, networking, events, and creative freedom.
 
 ### 🧭 Explore the Ecosystem
-
-- **Founder:** [@Anisroar](https://github.com)
-- **Portfolio:** [anisroar.github.io/portfolio](https://github.io)
-- **Telegram:** [@anisroar](https://t.me)
+- [**Founder & 1-on-1 Services:**](https://github.com/Anisroar)
+- [**Newsletter & Essays:**](https://roarofsoul.substack.com/)
+- [**Membership & Digital Shop:**](https://www.patreon.com/cw/ROARkingdom)
+- [**Direct Contact:**](https://t.me/anisroar)
 
 ---
 
