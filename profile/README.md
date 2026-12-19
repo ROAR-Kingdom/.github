@@ -1,6 +1,6 @@
 # Where big ideas become living systems. 👑
 
-Welcome to **ROAR Kingdom** — a creative tech studio, ecosystem, and lab founded by [@Anisroar](https://github.com).
+Welcome to **ROAR Kingdom** — a creative tech studio, ecosystem, and lab.
 
 We build practical AI workflows, custom web apps, and community-driven experiences for creators who want to stand out and scale without losing their soul.
 
@@ -12,10 +12,10 @@ We build practical AI workflows, custom web apps, and community-driven experienc
 - **ROAR of Soul** — our community branch dedicated to personal growth, networking, events, and creative freedom.
 
 ### 🧭 Explore the Ecosystem
-- [**Founder & 1-on-1 Services:**](https://github.com/Anisroar)
-- [**Newsletter & Essays:**](https://roarofsoul.substack.com/)
-- [**Membership & Digital Shop:**](https://www.patreon.com/cw/ROARkingdom)
-- [**Direct Contact:**](https://t.me/anisroar)
+- [**Founder & 1-on-1 Services**](https://github.com/Anisroar)
+- [**Newsletter & Essays**](https://roarofsoul.substack.com/)
+- [**Membership & Digital Shop**](https://www.patreon.com/cw/ROARkingdom)
+- [**Direct Contact**](https://t.me/anisroar)
 
 ---
 
